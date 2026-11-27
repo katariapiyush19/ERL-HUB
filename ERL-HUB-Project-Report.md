@@ -10,7 +10,7 @@ Maharaja Agrasen Institute of Technology · Department of Computer Science and E
 
 **Second team member, if applicable** [Fill in]
 
-**GitHub repository** [Add the repository URL after pushing the tested code]
+**GitHub repository** [katariapiyush19/ERL-HUB](https://github.com/katariapiyush19/ERL-HUB)
 
 ## Abstract
 
